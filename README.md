@@ -92,7 +92,7 @@ expo start
 
 | History | Settings | Settings (Theme Changed) | About |
 |---------|---------|-------------------------|-------|
-| ![History](./UIUX/history) | ![Settings](./UIUX/settings) | ![Settings Theme Changed](./UIUX/settingafterthemechanged) | ![About](./UIUX/about) |
+| ![History](UIUX/history) | ![Settings](./UIUX/settings) | ![Settings Theme Changed](./UIUX/settingafterthemechanged) | ![About](./UIUX/about) |
 
 | Screens Overview |
 |-----------------|
