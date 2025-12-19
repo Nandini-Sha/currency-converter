@@ -1,15 +1,15 @@
 import React from 'react';
 import { NavigationContainer, DefaultTheme } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
-import { useTheme, ThemeProvider } from './screens/ThemeContext';
+import { useTheme, ThemeProvider } from './frontend/screens/ThemeContext';
 
-import SplashScreen from './screens/SplashScreen';
-import HomeScreen from './screens/HomeScreen';
-import SelectCurrencyScreen from './screens/SelectCurrencyScreen';
-import HistoryScreen from './screens/HistoryScreen';
-import RatesScreen from './screens/RatesScreen';
-import SettingsScreen from './screens/SettingsScreen';
-import AboutScreen from './screens/AboutScreen';
+import SplashScreen from './frontend/screens/SplashScreen';
+import HomeScreen from './frontend/screens/HomeScreen';
+import SelectCurrencyScreen from './frontend/screens/SelectCurrencyScreen';
+import HistoryScreen from './frontend/screens/HistoryScreen';
+import RatesScreen from './frontend/screens/RatesScreen';
+import SettingsScreen from './frontend/screens/SettingsScreen';
+import AboutScreen from './frontend/screens/AboutScreen';
 
 const Stack = createStackNavigator();
 
