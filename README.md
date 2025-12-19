@@ -1,4 +1,7 @@
 # 💱 Currency Converter App
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![React Native](https://img.shields.io/badge/React_Native-v0.71-blue)](https://reactnative.dev/)
+[![Expo](https://img.shields.io/badge/Expo-SDK_50-green)](https://expo.dev/)
 
 A simple and modern **Currency Converter** app built with **React Native** and **Expo**. Convert currencies in real-time and track your conversion history locally.
 
@@ -74,6 +77,7 @@ frontend/
 
 1. Clone the repository:
 
+```
 
 git clone https://github.com/Nandini-Sha/currency-converter.git
 cd currency-converter/frontend
@@ -83,20 +87,25 @@ npm install
 yarn install
 
 expo start
+```
 
 ## 🖼 Screenshots
 
-| Home | Splash | Conversion | Live Rates |
-|------|--------|------------|------------|
-| ![Home](./UIUX/home.jpeg) | ![Splash](./UIUX/splash.jpeg) | ![Conversion](./UIUX/conversion.jpeg) | ![Live Rates](./UIUX/liveRat.jpege) |
+| Screens Overview | Home | 
+|-----------------|------|
+| ![Screens](./UIUX/screens.jpeg) | ![Home](./UIUX/home.jpeg) 
 
-| History | Settings | Settings (Theme Changed) | About |
-|---------|---------|-------------------------|-------|
-| ![History](UIUX/history.jpeg) | ![Settings](./UIUX/settings.jpeg) | ![Settings Theme Changed](./UIUX/settingafterthemechanged.jpeg) | ![About](./UIUX/about.jpeg) |
+| Splash | Conversion | Live Rates |
+|--------|------------|------------|
+| ![Splash](./UIUX/splash.jpeg) | ![Conversion](./UIUX/conversion.jpeg) | ![Live Rates](./UIUX/liveRate.jpege) |
 
-| Screens Overview |
-|-----------------|
-| ![Screens](./UIUX/screens.jpeg) |
+| History | About |
+|---------|-------|
+| ![History](UIUX/history.jpeg) | ![About](./UIUX/about.jpeg) |
+
+| Settings | Settings (Theme Changed) |
+|---------|-------------------------|
+| ![Settings](./UIUX/settings.jpeg) | ![Settings Theme Changed](./UIUX/settingafterthemechanged.jpeg) |
 
 ## 📌 Future Enhancements
 
