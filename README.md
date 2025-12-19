@@ -75,7 +75,7 @@ frontend/
 1. Clone the repository:
 
 
-git clone https://github.com/yourusername/currency-converter.git
+git clone https://github.com/Nandini-Sha/currency-converter.git
 cd currency-converter/frontend
 
 npm install
