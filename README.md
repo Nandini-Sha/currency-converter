@@ -29,7 +29,7 @@ A simple and modern **Currency Converter** app built with **React Native** and *
 - Clean, responsive, and simple interface  
 
 ---
-
+```
 ## 📁 Folder Structure
 frontend/
 ├── assets/                  # Images, logos, icons
@@ -67,7 +67,7 @@ frontend/
 ├── tsconfig.json
 ├── eslint.config.js
 └── README.md                # Project README
-
+```
 ---
 
 ## 🛠️ Setup Instructions
@@ -88,15 +88,15 @@ expo start
 
 | Home | Splash | Conversion | Live Rates |
 |------|--------|------------|------------|
-| ![Home](./UIUX/home) | ![Splash](./UIUX/splash) | ![Conversion](./UIUX/conversion) | ![Live Rates](./UIUX/liveRate) |
+| ![Home](./UIUX/home.jpeg) | ![Splash](./UIUX/splash.jpeg) | ![Conversion](./UIUX/conversion.jpeg) | ![Live Rates](./UIUX/liveRat.jpege) |
 
 | History | Settings | Settings (Theme Changed) | About |
 |---------|---------|-------------------------|-------|
-| ![History](UIUX/history) | ![Settings](./UIUX/settings) | ![Settings Theme Changed](./UIUX/settingafterthemechanged) | ![About](./UIUX/about) |
+| ![History](UIUX/history.jpeg) | ![Settings](./UIUX/settings.jpeg) | ![Settings Theme Changed](./UIUX/settingafterthemechanged.jpeg) | ![About](./UIUX/about.jpeg) |
 
 | Screens Overview |
 |-----------------|
-| ![Screens](./UIUX/screens) |
+| ![Screens](./UIUX/screens.jpeg) |
 
 ## 📌 Future Enhancements
 
