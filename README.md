@@ -97,7 +97,7 @@ expo start
 
 | Splash | Conversion | Live Rates |
 |--------|------------|------------|
-| ![Splash](./UIUX/splash.jpeg) | ![Conversion](./UIUX/conversion.jpeg) | ![Live Rates](./UIUX/liveRate.jpege) |
+| ![Splash](./UIUX/splash.jpeg) | ![Conversion](./UIUX/conversion.jpeg) | ![Live Rates](./UIUX/liveRate.jpeg) |
 
 | History | About |
 |---------|-------|
